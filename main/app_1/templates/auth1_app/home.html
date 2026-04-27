@@ -1,0 +1,23 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static "styles/styles.css" %}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+    <div class="container">
+        <h1 class="h1-home">Home</h1>
+        <p>Welcome, {{ request.user.username }}!</p>
+        <a class="a-home" href="{% url 'protected' %}">Go To Your Page</a>
+        <br><br>
+        <form action="{% url 'logout' %}" method="post">
+            {% csrf_token %}
+            <button type="submit" class="button-home">Log Out</button>
+        </form>
+    </div>
+</body>
+</html>

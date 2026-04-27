@@ -1,0 +1,17 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static 'styles/styles.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protected</title>
+</head>
+<body>
+    <div class="container">
+        <h1 class="h1-protect">Protected Page</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum fugiat iusto nemo quod quidem error corrupti accusantium in aspernatur. Qui ipsam nemo ea nihil pariatur deleniti officia earum assumenda mollitia!</p>
+        <a href="{% url 'home' %}" class="a-protected">Home Page</a>
+    </div>
+</body>
+</html>
